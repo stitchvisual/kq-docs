@@ -1,0 +1,12 @@
+# Repomix output (58K+ line codebase dump)
+repomix-output.xml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
